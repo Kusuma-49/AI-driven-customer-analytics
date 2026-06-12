@@ -1,0 +1,193 @@
+/* Main Background */
+
+.stApp{
+    background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+    );
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+    background:#111827;
+}
+
+/* Hero */
+
+.hero-banner{
+    background:linear-gradient(
+    90deg,
+    #06b6d4,
+    #3b82f6
+    );
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:25px;
+}
+
+/* Cards */
+
+.card{
+
+    background:rgba(
+    255,
+    255,
+    255,
+    0.08
+    );
+
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 8px 30px rgba(
+    0,
+    0,
+    0,
+    .3
+    );
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-5px);
+}
+
+/* KPI */
+
+.metric{
+
+    font-size:34px;
+
+    color:#00D4FF;
+
+    font-weight:bold;
+}
+
+.label{
+
+    color:white;
+
+    font-size:18px;
+}
+
+/* Feature Box */
+
+.feature-box{
+
+    background:rgba(
+    255,
+    255,
+    255,
+    0.08
+    );
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    color:white;
+
+    min-height:120px;
+}
+
+/* Insight */
+
+.insight-box{
+
+    background:rgba(
+    255,
+    255,
+    255,
+    0.08
+    );
+
+    border-left:5px solid #00D4FF;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-size:18px;
+}
+
+/* Dataframe */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+}
+
+/* Metric Cards */
+
+[data-testid="stMetric"]{
+
+    background:rgba(
+    255,
+    255,
+    255,
+    0.08
+    );
+
+    border-radius:15px;
+
+    padding:15px;
+}
+
+/* Buttons */
+
+.stButton > button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+    90deg,
+    #06b6d4,
+    #3b82f6
+    );
+
+    color:white;
+
+    font-weight:bold;
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00D4FF;
+
+    border-radius:10px;
+}
